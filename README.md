@@ -1,0 +1,2 @@
+# PROJETO-VITA
+Repositório destinado para o desenvolvimento do Projeto VITA e do ChatBot SUSI. Projeto feito para a Olimpíada de Empreendedorismo Bom Despacho 2025, oferecido pelo BD TechHub
